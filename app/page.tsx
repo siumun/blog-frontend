@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import TopBanner from "./components/TopBanner";
 import NavigationBar from "./components/NavigationBar";
 import PostCard from "./components/PostCard";
-import Subcription from "./components/Subscription"; 
+import Subscription from "./components/Subscription"; 
 
 export default function HomePage() {
     return (
@@ -14,7 +14,7 @@ export default function HomePage() {
                 <PostCard/>
             </Suspense>
 
-            <Subcription/>
+            <Subscription/>
         </>
     );
 }
