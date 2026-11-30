@@ -15,7 +15,7 @@ export default async function PostsList() {
     }
 
     const data = await response.json();
-    const posts: Post[] = data.posts
+    const posts: Post[] = data.posts;
 
     if (posts.length === 0) {
         return <p>No posts available</p>;

@@ -23,7 +23,8 @@ export default function NavigationBar() {
             }
 
             const data = await response.json();
-            setTags(data);
+            const tags: Tag[] = data.tags;
+            setTags(tags);
         };
 
         fetchTags().catch(console.error);
